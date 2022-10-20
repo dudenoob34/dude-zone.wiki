@@ -2,8 +2,6 @@ Welcome to the dude-hub wiki!
 
 
 People
--Plain
+* -Plain
 
-*
-
-Description: the c 5
+* Description: the c 5
